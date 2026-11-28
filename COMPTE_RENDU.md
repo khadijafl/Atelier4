@@ -33,3 +33,4 @@ Après `pip install -e ".[api,dev]"`, `pytest` n'avait plus qu'un échec (la com
 - `docs/adr/005-packaging.md` : `>=` dans `pyproject.toml` et `==` dans `requirements.txt`, modèle laissé à côté du package.
 
 ## Lien de la pull request
+https://github.com/khadijafl/Atelier4/pull/3
